@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="Quarterly Listing Supply and Archived Sales" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;background:#ffffff;">
+  <title>Quarterly Listing Supply and Archived Sales</title>
+  <rect x="0.5" y="0.5" width="919" height="389" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="34" font-size="18" font-weight="700" fill="#0f172a">Quarterly Listing Supply &amp; Archived Sales (2022-Q3 – 2026-Q4)</text>
+  <text x="28" y="54" font-size="12" fill="#475569">Active supply inflow vs. listings marked SOLD on WeSellMachines.com (public industrial machinery catalog).</text>
+
+  <rect x="58" y="68" width="12" height="10" rx="2" fill="#0f4c81"/>  <text x="76" y="77" font-size="11" fill="#475569">Listings added</text>  <rect x="173" y="68" width="12" height="10" rx="2" fill="#d97706"/>  <text x="191" y="77" font-size="11" fill="#475569">Marked SOLD (2025-Q1 includes bulk archive sweep)</text>
+  <line x1="58" y1="298.0" x2="888" y2="298.0" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="50" y="302.0" font-size="10.5" fill="#475569" text-anchor="end">0</text>
+  <line x1="58" y1="268.6" x2="888" y2="268.6" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="50" y="272.6" font-size="10.5" fill="#475569" text-anchor="end">50</text>
+  <line x1="58" y1="239.1" x2="888" y2="239.1" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="50" y="243.1" font-size="10.5" fill="#475569" text-anchor="end">100</text>
+  <line x1="58" y1="209.7" x2="888" y2="209.7" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="50" y="213.7" font-size="10.5" fill="#475569" text-anchor="end">150</text>
+  <line x1="58" y1="180.3" x2="888" y2="180.3" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="50" y="184.3" font-size="10.5" fill="#475569" text-anchor="end">200</text>
+  <line x1="58" y1="150.9" x2="888" y2="150.9" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="50" y="154.9" font-size="10.5" fill="#475569" text-anchor="end">250</text>
+  <line x1="58" y1="121.4" x2="888" y2="121.4" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="50" y="125.4" font-size="10.5" fill="#475569" text-anchor="end">300</text>
+  <line x1="58" y1="92.0" x2="888" y2="92.0" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="50" y="96.0" font-size="10.5" fill="#475569" text-anchor="end">350</text>
+  <rect x="64.4" y="292.1" width="15.7" height="5.9" rx="2" fill="#0f4c81"/>
+  <rect x="82.1" y="298.0" width="15.7" height="0.0" rx="2" fill="#d97706"/>
+  <text x="81.1" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 81.1 314)">2022-Q3</text>
+  <rect x="110.5" y="286.2" width="15.7" height="11.8" rx="2" fill="#0f4c81"/>
+  <rect x="128.2" y="298.0" width="15.7" height="0.0" rx="2" fill="#d97706"/>
+  <text x="127.2" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 127.2 314)">2022-Q4</text>
+  <rect x="156.6" y="255.6" width="15.7" height="42.4" rx="2" fill="#0f4c81"/>
+  <rect x="174.3" y="297.4" width="15.7" height="0.6" rx="2" fill="#d97706"/>
+  <text x="173.3" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 173.3 314)">2023-Q1</text>
+  <rect x="202.7" y="250.3" width="15.7" height="47.7" rx="2" fill="#0f4c81"/>
+  <rect x="220.4" y="296.8" width="15.7" height="1.2" rx="2" fill="#d97706"/>
+  <text x="219.4" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 219.4 314)">2023-Q2</text>
+  <rect x="248.8" y="295.6" width="15.7" height="2.4" rx="2" fill="#0f4c81"/>
+  <rect x="266.5" y="297.4" width="15.7" height="0.6" rx="2" fill="#d97706"/>
+  <text x="265.5" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 265.5 314)">2023-Q3</text>
+  <rect x="294.9" y="288.6" width="15.7" height="9.4" rx="2" fill="#0f4c81"/>
+  <rect x="312.6" y="298.0" width="15.7" height="0.0" rx="2" fill="#d97706"/>
+  <text x="311.6" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 311.6 314)">2023-Q4</text>
+  <rect x="341.0" y="277.4" width="15.7" height="20.6" rx="2" fill="#0f4c81"/>
+  <rect x="358.7" y="288.6" width="15.7" height="9.4" rx="2" fill="#d97706"/>
+  <text x="357.7" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 357.7 314)">2024-Q1</text>
+  <rect x="387.2" y="292.1" width="15.7" height="5.9" rx="2" fill="#0f4c81"/>
+  <rect x="404.8" y="298.0" width="15.7" height="0.0" rx="2" fill="#d97706"/>
+  <text x="403.8" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 403.8 314)">2024-Q2</text>
+  <rect x="433.3" y="297.4" width="15.7" height="0.6" rx="2" fill="#0f4c81"/>
+  <rect x="450.9" y="298.0" width="15.7" height="0.0" rx="2" fill="#d97706"/>
+  <text x="449.9" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 449.9 314)">2024-Q3</text>
+  <rect x="479.4" y="160.9" width="15.7" height="137.1" rx="2" fill="#0f4c81"/>
+  <rect x="497.1" y="297.4" width="15.7" height="0.6" rx="2" fill="#d97706"/>
+  <text x="496.1" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 496.1 314)">2024-Q4</text>
+  <rect x="525.5" y="152.0" width="15.7" height="146.0" rx="2" fill="#0f4c81"/>
+  <rect x="543.2" y="92.0" width="15.7" height="206.0" rx="2" fill="#d97706"/>
+  <text x="550.0" y="86.0" font-size="9" font-weight="700" fill="#b91c1c" text-anchor="middle">sweep*</text>
+  <text x="542.2" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 542.2 314)">2025-Q1</text>
+  <rect x="571.6" y="252.7" width="15.7" height="45.3" rx="2" fill="#0f4c81"/>
+  <rect x="589.3" y="296.8" width="15.7" height="1.2" rx="2" fill="#d97706"/>
+  <text x="588.3" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 588.3 314)">2025-Q2</text>
+  <rect x="617.7" y="283.9" width="15.7" height="14.1" rx="2" fill="#0f4c81"/>
+  <rect x="635.4" y="297.4" width="15.7" height="0.6" rx="2" fill="#d97706"/>
+  <text x="634.4" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 634.4 314)">2025-Q3</text>
+  <rect x="663.8" y="270.3" width="15.7" height="27.7" rx="2" fill="#0f4c81"/>
+  <rect x="681.5" y="298.0" width="15.7" height="0.0" rx="2" fill="#d97706"/>
+  <text x="680.5" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 680.5 314)">2025-Q4</text>
+  <rect x="709.9" y="281.5" width="15.7" height="16.5" rx="2" fill="#0f4c81"/>
+  <rect x="727.6" y="298.0" width="15.7" height="0.0" rx="2" fill="#d97706"/>
+  <text x="726.6" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 726.6 314)">2026-Q1</text>
+  <rect x="756.0" y="258.0" width="15.7" height="40.0" rx="2" fill="#0f4c81"/>
+  <rect x="773.7" y="297.4" width="15.7" height="0.6" rx="2" fill="#d97706"/>
+  <text x="772.7" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 772.7 314)">2026-Q2</text>
+  <rect x="802.2" y="238.0" width="15.7" height="60.0" rx="2" fill="#0f4c81"/>
+  <rect x="819.8" y="297.4" width="15.7" height="0.6" rx="2" fill="#d97706"/>
+  <text x="818.8" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 818.8 314)">2026-Q3</text>
+  <rect x="848.3" y="223.3" width="15.7" height="74.7" rx="2" fill="#0f4c81"/>
+  <rect x="865.9" y="282.1" width="15.7" height="15.9" rx="2" fill="#d97706"/>
+  <text x="864.9" y="314" font-size="9.5" fill="#475569" text-anchor="end" transform="rotate(-38 864.9 314)">2026-Q4</text>
+  <line x1="28" y1="358" x2="892" y2="358" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="376" font-size="10.5" fill="#475569">*2025-Q1 spike (350 units) reflects bulk archive cleanup. Source: WeSellMachines.com (2026-Q4) · CC-BY-4.0</text>
+
+</svg>

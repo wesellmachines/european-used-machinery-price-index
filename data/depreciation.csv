@@ -1,0 +1,25 @@
+scope,label,base_bucket,age_bucket,age_min,age_max,n,p10_eur,p25_eur,median_eur,p75_eur,p90_eur,mean_eur,iqr_eur,index_base_100
+overall,All Industrial Machinery,0-5 yrs,0-5 yrs,0,5,30,3560,8300,21750,57300,89920,36251,49000,100.0
+overall,All Industrial Machinery,0-5 yrs,6-10 yrs,6,10,48,6070,12000,28000,50125,104290,45946,38125,128.7
+overall,All Industrial Machinery,0-5 yrs,11-15 yrs,11,15,50,6750,16500,26674,39125,58200,33323,22625,122.6
+overall,All Industrial Machinery,0-5 yrs,16-20 yrs,16,20,60,3234,6970,13850,24375,52349,24158,17405,63.7
+overall,All Industrial Machinery,0-5 yrs,21-30 yrs,21,30,73,1940,4939,12600,25000,38240,17636,20061,57.9
+overall,All Industrial Machinery,0-5 yrs,30+ yrs,31,120,57,684,1550,5500,13081,34800,17178,11531,25.3
+sensitivity,All Machinery (Structured Year Column Only),0-5 yrs,0-5 yrs,0,5,26,3400,8300,19050,57050,90000,35217,48750,100.0
+sensitivity,All Machinery (Structured Year Column Only),0-5 yrs,6-10 yrs,6,10,36,7800,12800,28000,67000,99350,47854,54200,147.0
+sensitivity,All Machinery (Structured Year Column Only),0-5 yrs,11-15 yrs,11,15,40,4450,13800,25000,39625,57100,32785,25825,131.2
+sensitivity,All Machinery (Structured Year Column Only),0-5 yrs,16-20 yrs,16,20,42,3262,7278,13100,19966,47700,20181,12688,68.8
+sensitivity,All Machinery (Structured Year Column Only),0-5 yrs,21-30 yrs,21,30,47,1666,3850,12600,22270,38720,17257,18420,66.1
+sensitivity,All Machinery (Structured Year Column Only),0-5 yrs,30+ yrs,31,120,49,547,1353,5300,13000,21600,17139,11647,27.8
+sector,Woodworking machinery,0-5 yrs,0-5 yrs,0,5,11,8100,21455,35000,72500,88800,48274,51045,100.0
+sector,Woodworking machinery,0-5 yrs,6-10 yrs,6,10,21,9500,13500,25000,46500,99700,47923,33000,71.4
+sector,Woodworking machinery,0-5 yrs,11-15 yrs,11,15,13,7560,12850,25000,29300,46864,34263,16450,71.4
+sector,Woodworking machinery,0-5 yrs,16-20 yrs,16,20,18,8023,14400,17500,40992,82050,40056,26592,50.0
+sector,Woodworking machinery,0-5 yrs,21-30 yrs,21,30,33,2094,7420,18000,27000,54612,22184,19580,51.4
+sector,Woodworking machinery,0-5 yrs,30+ yrs,31,120,18,1385,2725,7720,16323,44844,24881,13598,22.1
+sector,Metal processing machinery,0-5 yrs,0-5 yrs,0,5,10,3010,5825,17100,22625,72910,26820,16800,100.0
+sector,Metal processing machinery,0-5 yrs,6-10 yrs,6,10,13,6153,12500,41500,85000,109140,55036,72500,242.7
+sector,Metal processing machinery,0-5 yrs,11-15 yrs,11,15,15,10220,18744,25897,39750,65200,32939,21006,151.4
+sector,Metal processing machinery,0-5 yrs,16-20 yrs,16,20,13,8320,10110,16900,27000,35000,18940,16890,98.8
+sector,Metal processing machinery,0-5 yrs,21-30 yrs,21,30,17,2806,5650,9000,13059,18180,10196,7409,52.6
+sector,Metal processing machinery,0-5 yrs,30+ yrs,31,120,22,754,1313,4050,6725,13900,6358,5412,23.7

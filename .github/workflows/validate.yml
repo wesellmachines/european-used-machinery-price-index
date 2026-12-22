@@ -1,0 +1,24 @@
+name: Validate Price Index
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validation dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Verify charts, CSVs, and report are in sync
+        run: |
+          python3 scripts/generate_charts.py --input data/index.json --out-dir charts
+          python3 scripts/build_report.py --input data/index.json --data-dir data --reports-dir reports
+          git diff --exit-code
+      - name: Run test suite
+        run: pytest -v

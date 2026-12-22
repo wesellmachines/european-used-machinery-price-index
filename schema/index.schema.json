@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/wesellmachines/european-used-machinery-price-index/main/schema/index.schema.json",
+  "title": "European Used Machinery Price Index Snapshot",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "index_name",
+    "quarter",
+    "generated_at",
+    "source",
+    "methodology",
+    "summary",
+    "sectors",
+    "categories",
+    "depreciation_curves",
+    "conditions",
+    "countries",
+    "top_brands",
+    "quarterly_volume"
+  ],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "index_name": { "type": "string" },
+    "quarter": { "type": "string", "pattern": "^20[2-9][0-9]-Q[1-4]$" },
+    "generated_at": { "type": "string" },
+    "source": {
+      "type": "object",
+      "required": ["publisher", "publisher_url", "author", "license", "snapshot_scope", "data_window"],
+      "properties": {
+        "publisher": { "type": "string" },
+        "publisher_url": { "type": "string", "format": "uri" },
+        "author": { "type": "string" },
+        "license": { "const": "CC-BY-4.0" },
+        "snapshot_scope": { "type": "string" },
+        "data_window": {
+          "type": "object",
+          "required": ["start_quarter", "end_quarter"],
+          "properties": {
+            "start_quarter": { "type": "string" },
+            "end_quarter": { "type": "string" }
+          }
+        }
+      }
+    },
+    "methodology": {
+      "type": "object",
+      "required": [
+        "base_currency",
+        "tax_basis",
+        "fx_reference_source",
+        "fx_reference_date",
+        "fx_rates",
+        "min_sample_size_n",
+        "min_brand_sample_size_n",
+        "known_limitations"
+      ],
+      "properties": {
+        "base_currency": { "const": "EUR" },
+        "min_sample_size_n": { "type": "integer", "minimum": 5 },
+        "min_brand_sample_size_n": { "type": "integer", "minimum": 5 },
+        "fx_rates": {
+          "type": "object",
+          "required": ["EUR_PLN", "EUR_USD"],
+          "properties": {
+            "EUR_PLN": { "type": "number", "exclusiveMinimum": 0 },
+            "EUR_USD": { "type": "number", "exclusiveMinimum": 0 }
+          }
+        }
+      }
+    },
+    "summary": { "type": "object" },
+    "sectors": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/priceStatsItem" }
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/priceStatsItem" }
+    },
+    "depreciation_curves": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["scope", "label", "base_bucket", "total_n", "buckets"],
+        "properties": {
+          "scope": { "enum": ["overall", "sensitivity", "sector"] },
+          "buckets": {
+            "type": "array",
+            "minItems": 2,
+            "items": { "$ref": "#/$defs/priceStatsItem" }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/priceStatsItem" }
+    },
+    "countries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["country_iso", "country_name", "total_listings", "share_of_total_pct"],
+        "properties": {
+          "total_listings": { "type": "integer", "minimum": 1 },
+          "median_eur": { "type": ["integer", "null"] }
+        }
+      }
+    },
+    "top_brands": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/priceStatsItem" }
+    },
+    "quarterly_volume": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["quarter", "listings_added", "listings_marked_sold"],
+        "properties": {
+          "quarter": { "type": "string", "pattern": "^20[2-9][0-9]-Q[1-4]$" },
+          "listings_added": { "type": "integer", "minimum": 0 },
+          "listings_marked_sold": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "priceStatsItem": {
+      "type": "object",
+      "required": ["n", "p10_eur", "p25_eur", "median_eur", "p75_eur", "p90_eur", "mean_eur", "iqr_eur"],
+      "properties": {
+        "n": { "type": "integer", "minimum": 5 },
+        "p10_eur": { "type": "integer", "minimum": 0 },
+        "p25_eur": { "type": "integer", "minimum": 0 },
+        "median_eur": { "type": "integer", "minimum": 0 },
+        "p75_eur": { "type": "integer", "minimum": 0 },
+        "p90_eur": { "type": "integer", "minimum": 0 },
+        "mean_eur": { "type": "integer", "minimum": 0 },
+        "iqr_eur": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}

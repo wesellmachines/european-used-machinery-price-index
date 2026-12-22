@@ -1,0 +1,16 @@
+sector_id,sector_name,sector_slug,total_listings,active_listings,sold_listings,n,share_of_priced_pct,p10_eur,p25_eur,median_eur,p75_eur,p90_eur,mean_eur,iqr_eur,priced_with_yom,wsm_url
+1260,Woodworking machinery,woodworking-machinery,689,359,330,668,58.0,1782,3693,10325,25000,56385,24988,21307,114,https://www.wesellmachines.com/woodworking-machinery/
+1261,Metal processing machinery,metal-processing-machinery,207,194,13,191,16.6,1000,3300,10110,23275,46750,21283,19975,90,https://www.wesellmachines.com/metal-processing-machinery/
+1259,Construction machinery,construction-machinery,79,33,46,77,6.7,9440,15562,44657,218774,338881,134118,203212,24,https://www.wesellmachines.com/construction-machinery/
+1266,Printing machinery,printing-machinery,31,30,1,29,2.5,678,1900,7900,23600,38100,16275,21700,10,https://www.wesellmachines.com/printing-machinery/
+1262,"Paper, cardboard, foil processing machinery",paper-cardboard-foil-processing-machinery,32,29,3,27,2.3,2062,9190,23320,47693,105500,53860,38503,5,https://www.wesellmachines.com/paper-cardboard-foil-processing-machinery/
+1265,Packaging machinery,packaging-machinery,22,21,1,21,1.8,1376,2350,8571,34000,97400,26710,31650,9,https://www.wesellmachines.com/packaging-machinery/
+1286,Air compressors & pneumatic equipment,air-compressors-pneumatic-equipment,18,17,1,18,1.6,1620,2276,3750,8198,16937,8328,5922,10,https://www.wesellmachines.com/air-compressors-pneumatic-equipment/
+1272,Food processing machinery,food-processing-machinery,17,17,0,17,1.5,2500,3280,6315,28000,50295,46222,24720,11,https://www.wesellmachines.com/food-processing-machinery/
+1255,Power engineering equipment & electrical supplies,power-engineering-equipment-electrical-supplies,16,12,4,16,1.4,4693,5604,11559,23866,45500,25852,18262,5,https://www.wesellmachines.com/power-engineering-equipment-electrical-supplies/
+1264,Plastic processing machinery,plastic-processing-machinery,19,17,2,16,1.4,3665,5977,10075,16875,32085,15016,10898,10,https://www.wesellmachines.com/plastic-processing-machinery/
+1275,Propulsion & conveying technology,propulsion-conveying-technology,14,14,0,14,1.2,854,4200,12450,26400,46900,18133,22200,6,https://www.wesellmachines.com/propulsion-conveying-technology/
+1254,Industrial automation technology,industrial-automation-technology,13,13,0,13,1.1,6020,8000,16000,25000,36280,19197,17000,6,https://www.wesellmachines.com/industrial-automation-technology/
+1270,Special purpose machines,special-purpose-machines,6,6,0,6,0.5,3299,3981,16950,32700,39500,19916,28719,2,https://www.wesellmachines.com/special-purpose-machines/
+2058,Electronics Manufacturing Machines,electronics-manufacturing-machines,6,6,0,6,0.5,2140,2965,6095,9225,17950,8728,6260,1,https://www.wesellmachines.com/electronics-manufacturing-machines/
+1268,Stone working machines,stone-working-machines,5,5,0,5,0.4,4000,7000,8000,28000,47200,21000,21000,1,https://www.wesellmachines.com/stone-working-machines/

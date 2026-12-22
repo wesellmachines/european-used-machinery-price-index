@@ -1,0 +1,65 @@
+name: Quarterly Snapshot Reminder & Check
+
+on:
+  schedule:
+    # 06:15 UTC on the 2nd day of Jan, Apr, Jul, Oct
+    - cron: "15 6 2 1,4,7,10 *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  quarterly-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validation dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Validate current archive and tests
+        run: pytest -v
+      - name: Determine expected quarter and remind if missing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, os, subprocess
+          from pathlib import Path
+
+          now = dt.datetime.now(dt.timezone.utc)
+          # On 2nd day of Q start, previous calendar quarter is ready to publish.
+          prev_month = now.month - 1 or 12
+          prev_year = now.year - 1 if now.month == 1 else now.year
+          expected_q = f"{prev_year}-Q{(prev_month - 1) // 3 + 1}"
+          archive = Path(f"data/history/{expected_q}.json")
+          if archive.exists():
+              print(f"Snapshot {expected_q} already published at {archive}.")
+              raise SystemExit(0)
+
+          title = f"Quarterly snapshot due: {expected_q}"
+          existing = subprocess.check_output(
+              ["gh", "issue", "list", "--state", "open", "--search", title, "--json", "number"],
+              text=True,
+          )
+          if json.loads(existing):
+              print(f"Open reminder issue already exists for {expected_q}.")
+              raise SystemExit(0)
+
+          body = (
+              f"The **{expected_q}** snapshot has not yet been published to `data/history/{expected_q}.json`.\n\n"
+              f"Run the read-only aggregation pipeline locally with current ECB reference FX rates:\n"
+              f"```bash\n"
+              f"python3 scripts/aggregate_wsm_index.py --db wesell --quarter {expected_q} \\\n"
+              f"  --fx-date YYYY-MM-DD --eur-pln <rate> --eur-usd <rate> --output data/index.json\n"
+              f"python3 scripts/generate_charts.py --input data/index.json --out-dir charts\n"
+              f"python3 scripts/build_report.py --input data/index.json --data-dir data --reports-dir reports --archive\n"
+              f"pytest -v\n"
+              f"```\n"
+              f"Then commit, open a PR, and tag release `v{prev_year}.{(prev_month - 1) // 3 + 1}.0`."
+          )
+          subprocess.check_call(["gh", "issue", "create", "--title", title, "--body", body])
+          PY

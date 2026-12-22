@@ -1,0 +1,49 @@
+category_id,category_name,sector_id,sector_name,total_listings,active_priced_n,sold_priced_n,n,p10_eur,p25_eur,median_eur,p75_eur,p90_eur,mean_eur,iqr_eur,median_yom,yom_sample_n,wsm_url
+1491,Saws,1260,Woodworking machinery,145,42,102,144,2188,3789,7420,23241,45762,19346,19452,2007,17,https://www.wesellmachines.com/woodworking-machinery/saws/
+1497,Planers,1260,Woodworking machinery,68,19,49,68,3135,3812,7308,16110,39202,16313,12298,,4,https://www.wesellmachines.com/woodworking-machinery/planers/
+1260,Woodworking machinery,1260,Woodworking machinery,69,51,5,56,5864,8119,17930,36290,61948,47936,28171,,3,https://www.wesellmachines.com/woodworking-machinery/
+1465,Milling machines,1260,Woodworking machinery,44,26,18,44,1293,1849,3022,13186,17700,9044,11337,1995,17,https://www.wesellmachines.com/woodworking-machinery/milling-machines/
+1489,Edgebanding machines,1260,Woodworking machinery,43,29,12,41,1556,4300,11254,27000,99700,32196,22700,2013,9,https://www.wesellmachines.com/woodworking-machinery/edgebanding-machines/
+1375,Other construction machinery,1259,Construction machinery,38,1,37,38,14463,35551,158611,315581,429125,201201,280030,,2,https://www.wesellmachines.com/construction-machinery/other-construction-machinery/
+1541,Lathes,1261,Metal processing machinery,36,33,1,34,2910,6425,16650,35500,56725,22394,29075,2003,20,https://www.wesellmachines.com/metal-processing-machinery/lathes/
+1501,Wood Sanders,1260,Woodworking machinery,34,15,19,34,1466,3067,5954,12230,26350,12108,9163,2010,6,https://www.wesellmachines.com/woodworking-machinery/wood-sanders/
+1494,Wood shredder,1260,Woodworking machinery,30,6,23,29,10758,11931,16442,25000,46308,23313,13069,,4,https://www.wesellmachines.com/woodworking-machinery/wood-shredder/
+1473,CNC-Processing machines,1260,Woodworking machinery,28,26,2,28,7513,19100,31000,51938,79400,41540,32838,2012,8,https://www.wesellmachines.com/woodworking-machinery/cnc-processing-machines/
+1492,Presses,1260,Woodworking machinery,26,17,9,26,2200,8154,17161,24135,31166,20644,15981,1998,6,https://www.wesellmachines.com/woodworking-machinery/woodworking-machinery-presses/
+1466,Other machinery,1260,Woodworking machinery,23,6,17,23,669,970,1759,7838,24713,7418,6868,,1,https://www.wesellmachines.com/woodworking-machinery/other-machinery/
+1503,Sawmills,1260,Woodworking machinery,24,17,5,22,5478,7084,16150,27123,73380,31037,20039,2012,7,https://www.wesellmachines.com/woodworking-machinery/sawmills/
+1522,Welding machines & cutting equipment,1261,Metal processing machinery,30,22,0,22,500,600,3028,7638,19487,8072,7038,2000,5,https://www.wesellmachines.com/metal-processing-machinery/welding-machines-cutting-equipment/
+1488,Combined machines,1260,Woodworking machinery,20,5,15,20,1719,2966,3214,6293,50645,12590,3327,,4,https://www.wesellmachines.com/woodworking-machinery/combined-machines/
+2059,Multirip Saws,1260,Woodworking machinery,18,17,0,17,6170,7668,14300,35000,71000,28342,27332,2018,9,https://www.wesellmachines.com/woodworking-machinery/multirip-saws/
+1509,Vertical machining centers,1261,Metal processing machinery,16,14,2,16,8756,12529,17699,25468,48450,23865,12939,2007,15,https://www.wesellmachines.com/metal-processing-machinery/vertical-machining-centers/
+1484,Drilling Machining Centers,1260,Woodworking machinery,15,7,8,15,3158,4375,16000,29500,42600,19081,25125,,2,https://www.wesellmachines.com/woodworking-machinery/drilling-machining-centers/
+1474,Sharpening machines,1260,Woodworking machinery,15,0,15,15,731,1015,2075,3022,6419,2791,2007,,0,https://www.wesellmachines.com/woodworking-machinery/sharpening-machines/
+1537,Presses,1261,Metal processing machinery,15,14,0,14,1350,3300,10889,27653,45500,19182,24353,,4,https://www.wesellmachines.com/metal-processing-machinery/metal-processing-machinery-presses/
+1536,Saws,1261,Metal processing machinery,13,11,2,13,1020,1600,3496,5841,10953,5206,4241,2004,6,https://www.wesellmachines.com/metal-processing-machinery/metal-processing-machinery-saws/
+1512,Wood milling machines,1261,Metal processing machinery,12,11,0,11,3400,3800,7700,12600,29000,12262,8800,2009,5,https://www.wesellmachines.com/metal-processing-machinery/wood-milling-machines/
+1514,Other machinery,1261,Metal processing machinery,11,8,3,11,880,1288,3609,17675,22500,39351,16387,,3,https://www.wesellmachines.com/metal-processing-machinery/metal-processing-machinery-other-machinery/
+1373,Cranes,1259,Construction machinery,10,2,8,10,31405,122895,179942,272921,292063,179186,150026,,1,https://www.wesellmachines.com/construction-machinery/cranes/
+1533,Sheet metal working,1261,Metal processing machinery,12,9,1,10,1500,2950,16500,28374,43900,24910,25424,2013,5,https://www.wesellmachines.com/metal-processing-machinery/sheet-metal-working/
+1472,Lacquering machines & equipment,1260,Woodworking machinery,11,10,0,10,970,3638,12750,25155,28658,15144,21517,,2,https://www.wesellmachines.com/woodworking-machinery/lacquering-machines-equipment/
+1967,Compressors,1286,Air compressors & pneumatic equipment,10,10,0,10,2691,3062,5223,9271,29461,11576,6209,2007,7,https://www.wesellmachines.com/air-compressors-pneumatic-equipment/air-compressors-pneumatic-equipment-compressors/
+1307,Generators,1255,Power engineering equipment & electrical supplies,9,5,4,9,5285,7740,17860,32000,62400,34703,24260,,3,https://www.wesellmachines.com/power-engineering-equipment-electrical-supplies/generators/
+1463,Double end tenoner,1260,Woodworking machinery,9,3,6,9,3251,3270,12743,16000,18400,10616,12730,,1,https://www.wesellmachines.com/woodworking-machinery/double-end-tenoner/
+1499,Dryers,1260,Woodworking machinery,7,6,1,7,40320,55193,90600,243583,243583,135934,188390,,3,https://www.wesellmachines.com/woodworking-machinery/dryers/
+1467,Complete workshops / machine packages,1260,Woodworking machinery,7,3,4,7,27101,39131,62926,78443,91064,58995,39312,,1,https://www.wesellmachines.com/woodworking-machinery/complete-workshops-machine-packages/
+1272,Food processing machinery,1272,Food processing machinery,7,7,0,7,2300,3250,28000,47250,250840,96943,44000,2015,5,https://www.wesellmachines.com/food-processing-machinery/
+1504,Dust Extraction,1260,Woodworking machinery,7,7,0,7,4460,8000,13081,14638,19392,12414,6638,,1,https://www.wesellmachines.com/woodworking-machinery/dust-extraction/
+1486,"Woodturning machines, Lathes",1260,Woodworking machinery,7,1,6,7,3703,6518,8999,23885,40331,19522,17367,,1,https://www.wesellmachines.com/woodworking-machinery/woodturning-machines-lathes/
+1540,Grinders,1261,Metal processing machinery,7,7,0,7,280,629,1105,3739,8580,3235,3110,,3,https://www.wesellmachines.com/metal-processing-machinery/grinders/
+1511,Universal machining centers,1261,Metal processing machinery,6,5,1,6,4600,12050,34850,52925,79000,39483,40875,,4,https://www.wesellmachines.com/metal-processing-machinery/universal-machining-centers/
+1562,Cardboard production,1262,"Paper, cardboard, foil processing machinery",6,6,0,6,8690,12490,25756,34113,69293,34580,21623,,1,https://www.wesellmachines.com/paper-cardboard-foil-processing-machinery/cardboard-production/
+1298,Assembly systems & assembling machines,1254,Industrial automation technology,6,6,0,6,9900,16675,25000,29500,34300,23067,12825,,3,https://www.wesellmachines.com/industrial-automation-technology/assembly-systems-assembling-machines/
+1270,Special purpose machines,1270,Special purpose machines,6,6,0,6,3299,3981,16950,32700,39500,19916,28719,,2,https://www.wesellmachines.com/special-purpose-machines/
+1535,Furnaces,1261,Metal processing machinery,6,6,0,6,6211,9991,13450,15500,50850,23504,5509,,2,https://www.wesellmachines.com/metal-processing-machinery/furnaces/
+2058,Electronics Manufacturing Machines,2058,Electronics Manufacturing Machines,6,6,0,6,2140,2965,6095,9225,17950,8728,6260,,1,https://www.wesellmachines.com/electronics-manufacturing-machines/
+1543,Drilling machines & boring mills,1261,Metal processing machinery,6,6,0,6,600,700,1150,1966,2894,1548,1266,,2,https://www.wesellmachines.com/metal-processing-machinery/drilling-machines-boring-mills/
+1481,Pallet production,1260,Woodworking machinery,5,5,0,5,41600,80000,135900,180000,218760,131300,100000,,3,https://www.wesellmachines.com/woodworking-machinery/pallet-production/
+1561,Corrugated cardboard manufacturing & processing,1262,"Paper, cardboard, foil processing machinery",5,3,2,5,14736,25000,59300,72000,94800,54839,47000,,0,https://www.wesellmachines.com/paper-cardboard-foil-processing-machinery/corrugated-cardboard-manufacturing-processing/
+2057,Overhead Cranes,1275,Propulsion & conveying technology,5,5,0,5,13980,24600,27000,28000,44200,28300,3400,,2,https://www.wesellmachines.com/propulsion-conveying-technology/overhead-cranes/
+2060,Used Nail Making Machines,1261,Metal processing machinery,5,5,0,5,4200,6000,9000,12500,12800,8700,6500,,3,https://www.wesellmachines.com/metal-processing-machinery/used-nail-making-machines/
+1700,Saws,1268,Stone working machines,5,5,0,5,4000,7000,8000,28000,47200,21000,21000,,1,https://www.wesellmachines.com/stone-working-machines/stone-working-machines-saws/
+1648,Book binding machines,1266,Printing machinery,5,4,1,5,490,550,690,3000,9840,3818,2450,,1,https://www.wesellmachines.com/printing-machinery/book-binding-machines/

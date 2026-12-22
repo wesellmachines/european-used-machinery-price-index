@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset or quarterly price index in research, appraisals, articles, or software, please cite it as below."
+type: dataset
+title: "European Used Machinery Price Index (Quarterly Open Benchmark)"
+abstract: "Anonymized, k-anonymized quarterly price benchmarks, IQR ranges, age-based depreciation curves, condition multipliers, geographic distribution, and market liquidity statistics for European used industrial machinery, derived from WeSellMachines.com."
+authors:
+  - family-names: "Białczyk"
+    given-names: "Marcin"
+    affiliation: "WeSellMachines.com (Spartacus Machinery Sp. z o.o.)"
+    website: "https://www.wesellmachines.com/marcin-bialczyk/"
+repository-code: "https://github.com/wesellmachines/european-used-machinery-price-index"
+url: "https://www.wesellmachines.com/machine-appraisal/"
+license: CC-BY-4.0
+version: "2026.4.0"
+date-released: "2026-12-23"
+keywords:
+  - used machinery
+  - industrial machinery
+  - price index
+  - depreciation
+  - machinery valuation
+  - manufacturing
+  - cnc
+  - woodworking machinery
+  - metalworking machinery
+  - open data

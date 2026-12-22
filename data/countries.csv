@@ -1,0 +1,6 @@
+country_iso,country_name,total_listings,share_of_total_pct,priced_n,p25_eur,median_eur,p75_eur
+PL,Poland,1179,98.0,1127,3806,11200,28000
+DE,Germany,14,1.16,14,4275,6650,24600
+GB,United Kingdom,4,0.33,4,,,
+IT,Italy,2,0.17,2,,,
+OTHER,Other / Single-Listing Countries (Grouped),4,0.33,,,,
